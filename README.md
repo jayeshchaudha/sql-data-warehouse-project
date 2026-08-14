@@ -204,7 +204,7 @@ Sample SQL queries included in the project:
 
 ## About Me
 
-**Jayesh Chaudhary** — Data Analyst with 3+ years of experience in reporting, SQL pipeline development, and data validation. Previously worked at **Enbridge (Canada)** as a DSM Tracking & Reporting Analyst, building Excel/VBA and SQL-based workflows that supported field operations across multiple Canadian provinces.
+**Jayesh Chaudhari** — Data Analyst with 3+ years of experience in reporting, SQL pipeline development, and data validation. Previously worked at **Enbridge (Canada)** as a DSM Tracking & Reporting Analyst, building Excel/VBA and SQL-based workflows that supported field operations across multiple Canadian provinces.
 
 Currently upskilling in Data Engineering — working with Python, Apache Airflow, dbt, and cloud platforms (Azure, AWS).
 
